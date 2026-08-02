@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /jeopardy/
+
+Sitemap: https://alishahroor.github.io/sitemap.xml
